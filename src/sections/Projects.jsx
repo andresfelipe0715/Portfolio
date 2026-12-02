@@ -3,8 +3,6 @@ import ProjectCard from "../components/ProjectCard";
 import useInView from "../hooks/useInView";
 
 export default function Projects() {
-  const featured = projects.find((p) => p.featured) ?? projects[0];
-  const rest = projects.filter((p) => p !== featured);
   const [ref, inView] = useInView();
 
   return (
@@ -15,13 +13,12 @@ export default function Projects() {
 
       <div
         ref={ref}
-        className={`reveal-stagger grid grid-cols-1 md:grid-cols-3 gap-4 md:auto-rows-[minmax(0,1fr)] ${inView ? "is-visible" : ""}`}
+        className={`reveal-stagger grid grid-cols-1 sm:grid-cols-2 gap-4 ${inView ? "is-visible" : ""}`}
       >
-        <div className="md:col-span-2 md:row-span-2">
-          <ProjectCard {...featured} featured />
-        </div>
-        {rest.map((p) => (
-          <ProjectCard key={p.title} {...p} />
+        {projects.map((p) => (
+          <div key={p.title} className="h-full">
+            <ProjectCard {...p} featured={p.featured} />
+          </div>
         ))}
       </div>
     </section>

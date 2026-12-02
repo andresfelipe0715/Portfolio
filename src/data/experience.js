@@ -24,4 +24,14 @@ export const experience = [
       "Worked within an Agile/Scrum methodology, using Git for version control and on-time delivery of tasks.",
     ],
   },
+  {
+    company: "Alsina Immigration Consulting Canada Inc.",
+    role: "Web Developer & IT Support",
+    period: "2021 – 2023",
+    bullets: [
+      "Built and maintained visaacanada.com, a WordPress site for a regulated Canadian immigration consultancy, with service pages, client testimonials, a contact form, consultation scheduling, and profile pre-evaluation flows.",
+      "Handled ongoing site maintenance: content updates, plugin and security updates, and fixes to keep the site reliable for prospective clients.",
+      "Supported day-to-day IT operations, including computer and software maintenance, setup, and troubleshooting.",
+    ],
+  },
 ];

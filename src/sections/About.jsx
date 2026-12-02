@@ -16,12 +16,14 @@ export default function About() {
             About <span className="text-gradient">Me</span>
           </h2>
           <p className="text-muted mb-6 max-w-2xl leading-relaxed text-lg">
-            I'm a Systems Engineer and Software Developer with experience in full-stack
-            development, SaaS applications, and AI tool integration and automation. I build
-            end-to-end solutions with React, Next.js, Python, FastAPI, PostgreSQL, and
-            Supabase — including APIs, real-time systems, secure databases, and automated
-            workflows. I'm focused on maintainable software that solves real product and
-            business needs.
+            I build software that takes manual work off people's plates. At AINOVIX I
+            shipped a B2B SaaS task platform with real-time sync, role-based access, and
+            Row Level Security — plus an AI assistant that runs 25 tools from natural
+            language. I also built AI-driven document workflows: LLM extraction with
+            Gemini, OCR, and deterministic validation for German e-invoicing compliance.
+            Earlier, I built and maintained a WordPress site for a regulated Canadian
+            immigration consultancy. I care about secure data boundaries, reliable
+            systems, and tools people actually use.
           </p>
 
           <div className="grid gap-4 grid-cols-1 sm:grid-cols-2">

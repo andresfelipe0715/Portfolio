@@ -8,9 +8,7 @@ export default function ProjectCard({
 }) {
   return (
     <article
-      className={`card pointer-events-auto h-full flex flex-col ${
-        featured ? "md:p-6 border-ring/60" : ""
-      }`}
+      className="card pointer-events-auto h-full flex flex-col"
       aria-labelledby={`${title}-h`}
     >
       {featured && (
@@ -22,9 +20,7 @@ export default function ProjectCard({
           <img
             src={image}
             alt={`${title} screenshot`}
-            className={`w-full object-cover rounded-xl transition-transform duration-300 ease-in-out group-hover:scale-105 ${
-              featured ? "h-64 md:h-72" : "h-40"
-            }`}
+            className="w-full object-cover rounded-xl h-56 md:h-72 transition-transform duration-300 ease-in-out group-hover:scale-105"
           />
         </div>
       )}
@@ -32,7 +28,7 @@ export default function ProjectCard({
       <header className="flex justify-between gap-2 items-start mb-2">
         <h3
           id={`${title}-h`}
-          className={`font-semibold m-0 ${featured ? "text-2xl" : "text-lg"}`}
+          className="font-semibold m-0 text-lg"
         >
           {title}
         </h3>
