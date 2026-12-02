@@ -43,7 +43,7 @@ export default function Hero() {
               View Projects
             </a>
             <a
-              href="https://docs.google.com/document/d/1WP1DtihD13xcSzQMz4A7Kz1h78ENo2uQ/edit?usp=sharing&ouid=105483751432569552413&rtpof=true&sd=true"
+              href="https://docs.google.com/document/d/138_wtYWjjz4Be3cTKUr-ZZyJR2m0rHkFiBgPRcm081E/edit?usp=sharing"
               target="_blank"
               rel="noreferrer"
               className="pointer-events-auto inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold glass hover:border-ring transition-all hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98]"
